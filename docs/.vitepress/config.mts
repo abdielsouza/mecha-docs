@@ -12,6 +12,10 @@ export default defineConfig({
   lastUpdated: true,
   cleanUrls: true,
   head: [['link', { rel: 'icon', href: `${base}logo.svg` }]],
+  ignoreDeadLinks: [
+    /^\/examples\/.*\.zig$/,
+    /^\/tests\/.*\.zig$/,
+  ],
   themeConfig: {
     logo: '/logo.svg',
     siteTitle: 'Mecha Docs',
@@ -26,5 +30,5 @@ export default defineConfig({
     outline: [2, 3],
     socialLinks: [{ icon: 'github', link: 'https://github.com/Hejsil/mecha' }],
     footer: { message: 'Unofficial community documentation · Mecha 0.12.0', copyright: 'Original source code: see the upstream MIT license.' }
-  }
+  },
 })
