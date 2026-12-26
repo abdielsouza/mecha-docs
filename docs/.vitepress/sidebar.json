@@ -1,0 +1,424 @@
+{
+  "/api/": [
+    {
+      "text": "API overview",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "API reference",
+          "link": "/api/index"
+        }
+      ]
+    },
+    {
+      "text": "Root",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "root.asStr",
+          "link": "/api/root/asStr"
+        },
+        {
+          "text": "root.combine",
+          "link": "/api/root/combine"
+        },
+        {
+          "text": "root.convert",
+          "link": "/api/root/convert"
+        },
+        {
+          "text": "root.ConvertError",
+          "link": "/api/root/ConvertError"
+        },
+        {
+          "text": "root.discard",
+          "link": "/api/root/discard"
+        },
+        {
+          "text": "root.enumeration",
+          "link": "/api/root/enumeration"
+        },
+        {
+          "text": "root.eos",
+          "link": "/api/root/eos"
+        },
+        {
+          "text": "root.Error",
+          "link": "/api/root/Error"
+        },
+        {
+          "text": "root.expectErr",
+          "link": "/api/root/expectErr"
+        },
+        {
+          "text": "root.expectOk",
+          "link": "/api/root/expectOk"
+        },
+        {
+          "text": "root.expectResult",
+          "link": "/api/root/expectResult"
+        },
+        {
+          "text": "root.inspect",
+          "link": "/api/root/inspect"
+        },
+        {
+          "text": "root.Inspector",
+          "link": "/api/root/Inspector"
+        },
+        {
+          "text": "root.int",
+          "link": "/api/root/int"
+        },
+        {
+          "text": "root.IntOptions",
+          "link": "/api/root/IntOptions"
+        },
+        {
+          "text": "root.intToken",
+          "link": "/api/root/intToken"
+        },
+        {
+          "text": "root.many",
+          "link": "/api/root/many"
+        },
+        {
+          "text": "root.manyN",
+          "link": "/api/root/manyN"
+        },
+        {
+          "text": "root.ManyNOptions",
+          "link": "/api/root/ManyNOptions"
+        },
+        {
+          "text": "root.ManyOptions",
+          "link": "/api/root/ManyOptions"
+        },
+        {
+          "text": "root.map",
+          "link": "/api/root/map"
+        },
+        {
+          "text": "root.mapConst",
+          "link": "/api/root/mapConst"
+        },
+        {
+          "text": "root.noop",
+          "link": "/api/root/noop"
+        },
+        {
+          "text": "root.oneOf",
+          "link": "/api/root/oneOf"
+        },
+        {
+          "text": "root.opt",
+          "link": "/api/root/opt"
+        },
+        {
+          "text": "root.Parser",
+          "link": "/api/root/Parser"
+        },
+        {
+          "text": "root.recursiveRef",
+          "link": "/api/root/recursiveRef"
+        },
+        {
+          "text": "root.ref",
+          "link": "/api/root/ref"
+        },
+        {
+          "text": "root.rest",
+          "link": "/api/root/rest"
+        },
+        {
+          "text": "root.Result",
+          "link": "/api/root/Result"
+        },
+        {
+          "text": "root.string",
+          "link": "/api/root/string"
+        },
+        {
+          "text": "root.toBool",
+          "link": "/api/root/toBool"
+        },
+        {
+          "text": "root.toChar",
+          "link": "/api/root/toChar"
+        },
+        {
+          "text": "root.toEnum",
+          "link": "/api/root/toEnum"
+        },
+        {
+          "text": "root.toFloat",
+          "link": "/api/root/toFloat"
+        },
+        {
+          "text": "root.toInt",
+          "link": "/api/root/toInt"
+        },
+        {
+          "text": "root.toStruct",
+          "link": "/api/root/toStruct"
+        },
+        {
+          "text": "root.unionInit",
+          "link": "/api/root/unionInit"
+        }
+      ]
+    },
+    {
+      "text": "ASCII",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "ascii.alphabetic",
+          "link": "/api/ascii/alphabetic"
+        },
+        {
+          "text": "ascii.alphanumeric",
+          "link": "/api/ascii/alphanumeric"
+        },
+        {
+          "text": "ascii.ascii",
+          "link": "/api/ascii/ascii"
+        },
+        {
+          "text": "ascii.char",
+          "link": "/api/ascii/char"
+        },
+        {
+          "text": "ascii.charPred",
+          "link": "/api/ascii/charPred"
+        },
+        {
+          "text": "ascii.control",
+          "link": "/api/ascii/control"
+        },
+        {
+          "text": "ascii.digit",
+          "link": "/api/ascii/digit"
+        },
+        {
+          "text": "ascii.graph",
+          "link": "/api/ascii/graph"
+        },
+        {
+          "text": "ascii.lower",
+          "link": "/api/ascii/lower"
+        },
+        {
+          "text": "ascii.not",
+          "link": "/api/ascii/not"
+        },
+        {
+          "text": "ascii.print",
+          "link": "/api/ascii/print"
+        },
+        {
+          "text": "ascii.range",
+          "link": "/api/ascii/range"
+        },
+        {
+          "text": "ascii.rangePred",
+          "link": "/api/ascii/rangePred"
+        },
+        {
+          "text": "ascii.upper",
+          "link": "/api/ascii/upper"
+        },
+        {
+          "text": "ascii.whitespace",
+          "link": "/api/ascii/whitespace"
+        },
+        {
+          "text": "ascii.wrap",
+          "link": "/api/ascii/wrap"
+        }
+      ]
+    },
+    {
+      "text": "UTF8",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "utf8.char",
+          "link": "/api/utf8/char"
+        },
+        {
+          "text": "utf8.not",
+          "link": "/api/utf8/not"
+        },
+        {
+          "text": "utf8.range",
+          "link": "/api/utf8/range"
+        },
+        {
+          "text": "utf8.wrap",
+          "link": "/api/utf8/wrap"
+        }
+      ]
+    }
+  ],
+  "/": [
+    {
+      "text": "Getting started",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "Guide",
+          "link": "/guide/index"
+        },
+        {
+          "text": "Installation",
+          "link": "/guide/install"
+        },
+        {
+          "text": "Parsing model",
+          "link": "/guide/model"
+        },
+        {
+          "text": "Diagnostics and failure",
+          "link": "/guide/errors"
+        },
+        {
+          "text": "Memory and ownership",
+          "link": "/guide/memory"
+        },
+        {
+          "text": "Composition recipes",
+          "link": "/guide/recipes"
+        },
+        {
+          "text": "Recursion and performance",
+          "link": "/guide/recursion"
+        },
+        {
+          "text": "Custom parsers",
+          "link": "/guide/custom"
+        },
+        {
+          "text": "Upstream examples",
+          "link": "/guide/examples"
+        }
+      ]
+    },
+    {
+      "text": "Practical handbook",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "Practical handbook",
+          "link": "/practical/index"
+        },
+        {
+          "text": "Prefix recognition and complete inputs",
+          "link": "/practical/prefix-and-completion"
+        },
+        {
+          "text": "Ordered choice and backtracking",
+          "link": "/practical/choice-and-backtracking"
+        },
+        {
+          "text": "Repetition, separators and progress",
+          "link": "/practical/repetition"
+        },
+        {
+          "text": "Numeric tokens and range checking",
+          "link": "/practical/numeric-tokens"
+        },
+        {
+          "text": "Byte parsers and Unicode code points",
+          "link": "/practical/byte-and-unicode"
+        },
+        {
+          "text": "Semantic values and source spans",
+          "link": "/practical/values-and-spans"
+        },
+        {
+          "text": "Failure offsets and diagnostic policy",
+          "link": "/practical/diagnostics"
+        },
+        {
+          "text": "Allocation and ownership in composed grammars",
+          "link": "/practical/ownership"
+        }
+      ]
+    },
+    {
+      "text": "Parser engineering",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "Parser engineering handbook",
+          "link": "/handbook/index"
+        },
+        {
+          "text": "Grammar and scope",
+          "link": "/handbook/grammar"
+        },
+        {
+          "text": "Scannerless lexical rules",
+          "link": "/handbook/lexical"
+        },
+        {
+          "text": "AST representation and allocation",
+          "link": "/handbook/ast"
+        },
+        {
+          "text": "Precedence and left associativity",
+          "link": "/handbook/precedence"
+        },
+        {
+          "text": "Recursive rules and progress",
+          "link": "/handbook/recursion"
+        },
+        {
+          "text": "Statements, blocks and functions",
+          "link": "/handbook/statements"
+        },
+        {
+          "text": "Failure handling and validation",
+          "link": "/handbook/diagnostics"
+        },
+        {
+          "text": "Verification and next steps",
+          "link": "/handbook/verification"
+        }
+      ]
+    },
+    {
+      "text": "Tutorials",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "Tutorials",
+          "link": "/tutorial/index"
+        },
+        {
+          "text": "Tutorial: a tiny declaration language",
+          "link": "/tutorial/language"
+        }
+      ]
+    },
+    {
+      "text": "Project",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "Mecha documentation \u2014 community edition v5",
+          "link": "/overview"
+        },
+        {
+          "text": "Changelog",
+          "link": "/CHANGELOG"
+        },
+        {
+          "text": "Review and publication status",
+          "link": "/REVIEW"
+        }
+      ]
+    }
+  ]
+}

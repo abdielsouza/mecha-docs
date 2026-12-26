@@ -1,0 +1,3 @@
+:root { --vp-c-brand-1: #176b70; --vp-c-brand-2: #237e83; --vp-c-brand-3: #176b70; --vp-c-brand-soft: rgba(23,107,112,.14); }
+.dark { --vp-c-brand-1: #79d6d2; --vp-c-brand-2: #52bdb9; --vp-c-brand-3: #287e80; --vp-c-brand-soft: rgba(121,214,210,.14); }
+.VPHero .name { letter-spacing: -.04em; }
